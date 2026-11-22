@@ -69,3 +69,7 @@ referenced as `/akshara.pdf` via `personal.resumeUrl`.
 
 Pushing to `main` triggers `.github/workflows/deploy.yml`, which builds the site
 and publishes `dist/` to GitHub Pages. No manual deploy step.
+
+If a deploy fails because of a GitHub outage, use **Re-run failed jobs** on the
+run: only the deploy job runs again, reusing the build. To deploy without a new
+commit, run the workflow from the Actions tab (**Run workflow**).
