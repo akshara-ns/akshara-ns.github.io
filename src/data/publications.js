@@ -3,6 +3,7 @@
 //  Newest first. `venue` is shown under the title.
 //  `authors` is in published order; the entry
 //  matching personal.name is shown in bold.
+//  `presentation` (optional) links a recorded talk.
 // ─────────────────────────────────────────────
 
 import { personal } from './about'
@@ -35,6 +36,7 @@ export const publications = [
     source: 'ACM',
     note: 'Best Paper Award',
     highlight: true,
+    presentation: 'https://www.youtube.com/watch?v=LslsbzxiEIs',
   },
   {
     id: 3,

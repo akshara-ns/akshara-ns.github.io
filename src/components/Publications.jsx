@@ -32,7 +32,7 @@ export default function Publications() {
               </p>
             )}
 
-            {/* Muted, not accent-coloured: none of this line is clickable.
+            {/* Muted, not accent-coloured: only the presentation link is clickable.
                 The venue already carries the year, so no separate year column. */}
             <p className="mt-1.5 text-sm text-navy/50">
               {paper.venue}
@@ -40,6 +40,14 @@ export default function Publications() {
               {paper.note && (
                 <span className={paper.highlight ? 'text-lavender-deeper' : undefined}>
                   {' · '}{paper.note}
+                </span>
+              )}
+              {paper.presentation && (
+                <span>
+                  {' · '}
+                  <a href={paper.presentation} target="_blank" rel="noopener noreferrer" className={linkClass}>
+                    Presentation ↗
+                  </a>
                 </span>
               )}
             </p>
