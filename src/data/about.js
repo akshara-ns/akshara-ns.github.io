@@ -10,7 +10,7 @@ export const personal = {
   name: 'Akshara Nadayanur Sathis Kanna',
   email: 'ns.akshara533@gmail.com',
   github: 'https://github.com/akshara-ns',
-  linkedin: 'https://www.linkedin.com/in/akshara-nadayanur-sathis-kanna',
+  linkedin: 'https://www.linkedin.com/in/akshara-nadayanur-sathis-kanna-6724681ba/',
   scholar: 'https://scholar.google.com/citations?user=QpIbaEQAAAAJ&hl=en',
   resumeUrl: '/akshara.pdf', // lives in /public
 }

@@ -67,7 +67,7 @@ export default function Contact() {
             <div>
               <p className="text-xs text-navy/40 uppercase tracking-widest mb-1">LinkedIn</p>
               <p className="text-sm text-navy group-hover:text-lavender-dark transition-colors">
-                {personal.linkedin.replace('https://linkedin.com/in/', 'in/')}
+                {personal.linkedin.replace(/^https?:\/\/(www\.)?linkedin\.com\//, '').replace(/\/$/, '')}
               </p>
             </div>
           </a>
