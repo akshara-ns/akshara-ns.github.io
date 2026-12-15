@@ -62,7 +62,7 @@ export const projects = [
     description: "Tested whether BioEmu's generated protein ensembles add signal about missense variants beyond AlphaMissense and ESM-1v, behind a pre-registered gate with a training-data contamination audit, protein-level splits, and noise floors from wild-type repeat ensembles. Built the sampling pipeline on Bridges-2 GPUs along with the MSA-reuse and conditioning-amplification controls. The gate failed cleanly: mutant ensembles differ from wild type at 2.2–6.5× sampling noise and concentrate near the substitution, but the shift does not track experimental ΔΔG, and burial read off a single predicted structure predicts stability better.",
     type: 'academic',
     tags: ['BioEmu', 'Protein Ensembles', 'Variant Effects', 'Pre-registered Evaluation', 'Contamination Audit', 'HPC / SLURM'],
-    github: null,
+    github: 'https://github.com/akshara-ns/bioemu-variants',
     demo: null,
     year: 2026,
   },
