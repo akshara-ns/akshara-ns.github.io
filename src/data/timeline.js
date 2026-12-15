@@ -25,7 +25,7 @@ export const timeline = [
     organizationUrl: links.shibaAi,
     period: 'May 2026 – Present',
     bullets: [
-      'Ran agent-panel experiments on collective consensus in panels of 50 LLM agents, covering 340 trials across six providers, varying reasoning effort and communication topology. Aggregate agreement alone hid locally ordered but globally fragmented states (arXiv preprint).',
+      'Ran agent-panel experiments on collective consensus in panels of 50 LLM agents, covering 340 trials across six providers, varying reasoning effort and communication topology. Aggregate agreement alone hid locally ordered but globally fragmented states (Social Simulation with LLMs Workshop, AAAI 2027).',
       'Built a paired-name audit of gender bias in five frontier LLMs screening Japanese resumes, over 43,200 API calls. A gender-neutrality instruction did not reduce the bias, while removing the candidate name removed nearly all of it (ECML PKDD 2026).',
     ],
   },

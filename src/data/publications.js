@@ -3,6 +3,7 @@
 //  Newest first. `venue` is shown under the title.
 //  `authors` is in published order; the entry
 //  matching personal.name is shown in bold.
+//  `slides` (optional) links a deck PDF in /public/slides.
 //  `presentation` (optional) links a recorded talk.
 // ─────────────────────────────────────────────
 
@@ -15,7 +16,7 @@ export const publications = [
     id: 4,
     title: 'Collective Regimes in Multi-Agent LLMs under Reasoning Effort and Communication Topology',
     authors: ['Machiko Hirota', me, 'Ujwal Kumar', 'Phan Xuan Tan'],
-    venue: 'Preprint, September 2026',
+    venue: 'Social Simulation with LLMs Workshop @ AAAI 2027',
     url: 'https://arxiv.org/abs/2609.35885',
     source: 'arXiv',
   },
@@ -26,6 +27,7 @@ export const publications = [
     venue: 'ECML PKDD 2026',
     url: 'https://arxiv.org/abs/2606.18649',
     source: 'arXiv',
+    slides: '/slides/gender-bias-llm-hiring.pdf',
   },
   {
     id: 2,

@@ -2,6 +2,12 @@ import { personal } from '../data/about'
 import { publications } from '../data/publications'
 import { linkClass } from './RichText'
 
+// Optional per-paper links, shown in this order after the venue line.
+const extraLinks = [
+  { key: 'slides', label: 'Slides' },
+  { key: 'presentation', label: 'Presentation' },
+]
+
 export default function Publications() {
   return (
     <section id="publications" className="py-24 px-6 max-w-3xl mx-auto">
@@ -32,7 +38,7 @@ export default function Publications() {
               </p>
             )}
 
-            {/* Muted, not accent-coloured: only the presentation link is clickable.
+            {/* Muted, not accent-coloured: only the slides and presentation links are clickable.
                 The venue already carries the year, so no separate year column. */}
             <p className="mt-1.5 text-sm text-navy/50">
               {paper.venue}
@@ -42,14 +48,14 @@ export default function Publications() {
                   {' · '}{paper.note}
                 </span>
               )}
-              {paper.presentation && (
-                <span>
+              {extraLinks.filter(link => paper[link.key]).map(link => (
+                <span key={link.key}>
                   {' · '}
-                  <a href={paper.presentation} target="_blank" rel="noopener noreferrer" className={linkClass}>
-                    Presentation ↗
+                  <a href={paper[link.key]} target="_blank" rel="noopener noreferrer" className={linkClass}>
+                    {link.label} ↗
                   </a>
                 </span>
-              )}
+              ))}
             </p>
           </li>
         ))}
